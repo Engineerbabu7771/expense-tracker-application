@@ -1,11 +1,9 @@
-const mongoose = require('mongoose');
+import mongoose from "mongoose"
 
-const databaseConnect = () => {
+export const databaseConnect = () => {
     mongoose
   .connect(
     'REDACTED_MONGODB_URI'
   )
   .then(() => console.log('Connected to MongoDB'))
 }
-
-module.exports = databaseConnect;
