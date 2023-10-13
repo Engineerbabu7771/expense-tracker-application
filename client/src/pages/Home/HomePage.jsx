@@ -27,8 +27,10 @@ export default function HomePage () {
         style={{
           backgroundColor: '#151515',
           height: '100%',
-          width: '100%',
-          fontFamily: 'Urbanist'
+          width: "100%",
+          fontFamily: 'Urbanist',
+          overflow:'hidden',
+
         }}
       >
         {/* HEADER FOR ALL PAGES! */}
