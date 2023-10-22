@@ -1,9 +1,9 @@
-import mongoose from "mongoose"
+import mongoose from 'mongoose'
 
 export const databaseConnect = () => {
-    mongoose
-  .connect(
-    'REDACTED_MONGODB_URI'
-  )
-  .then(() => console.log('Connected to MongoDB'))
+  mongoose
+    .connect(
+      'REDACTED_MONGODB_URI'
+    )
+    .then(() => console.log('Connected to MongoDB'))
 }
