@@ -27,10 +27,6 @@ export default function Row ({ category, i }) {
         <td>{category?.categoryName}</td>
         <td>{category?.colorCode}</td>
         <td>
-          {category?.categoryLimit ? category?.categoryLimit : 'infinity'}
-        </td>
-        <td>{category?.currency}</td>
-        <td>
           <p
             style={{
               display: 'flex',
